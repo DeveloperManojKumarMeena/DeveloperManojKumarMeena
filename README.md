@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/DeveloperManojKumarMeena"><img src="./cards/badge-github.svg" width="136" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/manojkumarmeenasir/"><img src="./cards/badge-linkedin.svg" width="136" alt="LinkedIn" /></a>
+   <a href="https://x.com/StudioVol"><img src="./cards/badge-x.svg" width="110" alt="X" /></a> <a href="https://www.facebook.com/manojkumar.meena.71404/"><img src="./cards/badge-facebook.svg" width="136" alt="Facebook" /></a><a href="https://www.linkedin.com/in/manojkumarmeenasir/"><img src="./cards/badge-linkedin.svg" width="136" alt="LinkedIn" /></a><a href="https://manojkumar281023.netlify.app/"><img src="./cards/badge-portfolio.svg" width="136" alt="Portfolio" />
 </div>
 
 ---
