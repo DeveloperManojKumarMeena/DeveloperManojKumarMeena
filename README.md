@@ -1,13 +1,11 @@
 <!-- Generated from profile.config.json. Edit the config and regenerate. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Finlandica+Headline:ital,wght@0,100..900;1,100..900&family=Metal+Mania&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
 <div align="center">
   <img src="./cards/header.svg" width="100%" alt="Manoj Kumar Meena — Full Stack Developer" />
 </div>
 
 <div align="center">
-    <a href="https://x.com/StudioVol"><img src="./cards/badge-x.svg" width="110" alt="X" /></a><a href="https://www.facebook.com/manojkumar.meena.71404/"><img src="./cards/badge-facebook.svg" width="136" alt="Facebook" /></a><a href="https://www.linkedin.com/in/manojkumarmeenasir/"><img src="./cards/badge-linkedin.svg" width="136" alt="LinkedIn" /></a><a href="https://manojkumar281023.netlify.app/"><img src="./cards/badge-portfolio.svg" width="136" alt="Portfolio" /></a>
+  <a href="https://github.com/DeveloperManojKumarMeena"><img src="./cards/badge-github.svg" width="136" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/manojkumarmeenasir/"><img src="./cards/badge-linkedin.svg" width="136" alt="LinkedIn" /></a>
 </div>
 
 ---
@@ -18,20 +16,14 @@
 
 ---
 
-## GitHub activity 
+## GitHub activity
 
 <div align="center">
-
   <img src="./cards/heatmap.svg" width="100%" alt="Actual GitHub contribution heatmap" /><br>
-  <h1 style="color: #D4AF37; font-family: Metal Mania; text-align: center;">
-  Every day, in Gold...
-</h1>
-
   <img src="./cards/activity.svg" width="100%" alt="Contribution statistics and streaks" />
 </div>
 
 ---
-
 
 <div align="center">
   <img src="./cards/title-projects.svg" width="100%" alt="Featured projects" /><br>
@@ -50,8 +42,7 @@
 
 <div align="center">
   <img src="./cards/connect.svg" width="100%" alt="Connect on GitHub and LinkedIn" /><br>
-  <a href="https://github.com/DeveloperManojKumarMeena"><img src="./cards/badge-github.svg" width="110" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/manojkumarmeenasir/"><img src="./cards/badge-linkedin.svg" width="110" alt="LinkedIn" /></a> <a href="https://x.com/StudioVol"><img src="./cards/badge-x.svg" width="90" alt="X" /></a> <a href="https://www.facebook.com/manojkumar.meena.71404/"><img src="./cards/badge-facebook.svg" width="110" alt="Facebook" /></a> <a href="https://leetcode.com/u/Ind_Manoj_Meena/"><img src="./cards/badge-leetcode.svg" width="110" alt="LeetCode" /></a> <a href="https://manojkumar281023.netlify.app/"><img src="./cards/badge-portfolio.svg" width="110" alt="Portfolio" /></a> 
-  <a href="https://codepen.io/Manoj-Kumar-Meena1996"><img src="./cards/badge-codepen.svg" width="110" alt="CodePen" /></a>
+  <a href="https://github.com/DeveloperManojKumarMeena"><img src="./cards/badge-github.svg" width="136" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/manojkumarmeenasir/"><img src="./cards/badge-linkedin.svg" width="136" alt="LinkedIn" /></a> <a href="https://x.com/StudioVol"><img src="./cards/badge-x.svg" width="110" alt="X" /></a> <a href="https://www.facebook.com/manojkumar.meena.71404/"><img src="./cards/badge-facebook.svg" width="110" alt="Facebook" /></a> <a href="https://leetcode.com/u/Ind_Manoj_Meena/"><img src="./cards/badge-leetcode.svg" width="110" alt="LeetCode" /></a> <a href="https://manojkumar281023.netlify.app/"><img src="./cards/badge-portfolio.svg" width="110" alt="Portfolio" /></a> <img src="./cards/badge-codepen.svg" width="110" alt="CodePen" />
 </div>
 
 ---
