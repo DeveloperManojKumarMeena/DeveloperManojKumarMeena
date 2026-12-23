@@ -1,7 +1,5 @@
 <!-- Generated from profile.config.json. Edit the config and regenerate. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Finlandica+Headline:ital,wght@0,100..900;1,100..900&family=Metal+Mania&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
 <div align="center">
   <img src="./cards/header.svg" width="100%" alt="Manoj Kumar Meena — Full Stack Developer" />
 </div>
@@ -23,9 +21,9 @@
 <div align="center">
 
   <img src="./cards/heatmap.svg" width="100%" alt="Actual GitHub contribution heatmap" /><br>
-  <h1 style="color: #D4AF37; font-family: Metal Mania; text-align: center;">
-  Every day, in Gold...
-</h1>
+ <div align="center">
+  <img src="./cards/title-gold.svg" width="100%" alt="Every day, in Gold..." />
+</div>
 
   <img src="./cards/activity.svg" width="100%" alt="Contribution statistics and streaks" />
 </div>
