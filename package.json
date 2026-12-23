@@ -1,0 +1,15 @@
+{
+  "name": "manoj-github-profile",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free animated gold GitHub profile cards",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-cards.mjs",
+    "generate:offline": "node scripts/generate-cards.mjs --offline",
+    "test": "node --test"
+  }
+}

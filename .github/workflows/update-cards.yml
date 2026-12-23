@@ -1,0 +1,35 @@
+name: Refresh profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-card-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - name: Generate from real GitHub data
+        env:
+          GITHUB_GRAPHQL_TOKEN: ${{ secrets.PROFILE_GRAPHQL_TOKEN }}
+        run: npm run generate
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards/ README.md contributions.json PREVIEW.html
+          if git diff --cached --quiet; then
+            echo "Cards already up to date."
+          else
+            git commit -m "chore: refresh GitHub profile cards"
+            git push
+          fi

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="298" height="226" viewBox="0 0 298 226" role="img" aria-label="Authentication Backend — A dedicated authentication backend. Exploring secure API development."><title>Authentication Backend — A dedicated authentication backend. Exploring secure API development.</title><style>
+@keyframes enter {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cellIn {from{opacity:0;transform:scale(.4)}72%{opacity:1;transform:scale(1.12)}to{opacity:1;transform:scale(1)}}
+@keyframes barIn {from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes blink {0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes boot {0%,72%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes fillBoot {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes sweep {from{transform:translateX(-150px)}to{transform:translateX(950px)}}
+.enter{animation:enter .65s cubic-bezier(.2,.75,.25,1) backwards}
+.cell{transform-box:fill-box;transform-origin:center;animation:cellIn .46s ease-out backwards}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:barIn .8s cubic-bezier(.2,.75,.25,1) backwards}
+.live{animation:blink 1.8s ease-in-out infinite}
+.loader{opacity:0;animation:boot 1.65s ease forwards}
+.progress{transform-box:fill-box;transform-origin:left;animation:fillBoot 1.15s cubic-bezier(.2,.8,.3,1) both}
+.scan{animation:sweep 2s linear 1.4s backwards;opacity:.6}
+.card-surface{transform-box:view-box;transform-origin:center;transition:transform .24s ease}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  svg:hover .card-surface{transform:scale(1.02)}
+}
+@media(prefers-reduced-motion:reduce){.enter,.cell,.bar,.live,.progress,.scan{animation:none!important;opacity:1;transform:none}.loader,.scan{display:none}}
+</style><g class="card-surface"><g transform="translate(4.47 3.3899999999999997) scale(.97)"><rect x="0.5" y="0.5" width="297" height="225" rx="13" fill="#0D1117" stroke="#3D392B"/><g class="enter" style="animation-delay:0.82s"><rect x="14" y="14" width="270" height="198" rx="8" fill="#161B22" stroke="#3D392B"/><text x="28" y="37" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#F5D979" text-anchor="start">BACKEND</text><rect x="28" y="49" width="24" height="2" rx="1" fill="#D4AF37" stroke="none"/><text x="28" y="78" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-size="23" fill="#F0F6FC" text-anchor="start">Authentication Backend</text><text x="28" y="120" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#A6B0BC" text-anchor="start">A dedicated authentication backend.</text><text x="28" y="137" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#A6B0BC" text-anchor="start">Exploring secure API development.</text><path d="M28 174L270 174" stroke="#3D392B" fill="none"/><text x="28" y="194" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#F5D979" text-anchor="start">View repository</text><text x="270" y="194" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#D4AF37" text-anchor="end">→</text></g></g></g></svg>

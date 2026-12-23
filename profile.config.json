@@ -1,0 +1,120 @@
+{
+  "username": "DeveloperManojKumarMeena",
+  "name": "Manoj Kumar Meena",
+  "role": "Full Stack Developer",
+  "tagline": "Building practical, secure and intelligent web applications.",
+  "focus": [
+    "MERN Stack",
+    "Microservices",
+    "AI Integration",
+    "Test-Driven Development"
+  ],
+  "stack": [
+    {
+      "title": "Frontend",
+      "items": [
+        "HTML5",
+        "CSS3 / SCSS",
+        "JavaScript",
+        "React"
+      ]
+    },
+    {
+      "title": "Backend",
+      "items": [
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "JWT / RBAC"
+      ]
+    },
+    {
+      "title": "Data & tools",
+      "items": [
+        "MongoDB",
+        "Redis",
+        "Git / GitHub",
+        "Postman"
+      ]
+    },
+    {
+      "title": "Engineering",
+      "items": [
+        "Jest",
+        "Microservices",
+        "Razorpay",
+        "AI APIs"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "onmipulse-mart-ai",
+      "title": "OmniPulse Mart AI",
+      "category": "IN DEVELOPMENT",
+      "lines": [
+        "A microservices-based commerce project.",
+        "Cart, orders, payments and AI features."
+      ],
+      "tech": "Node.js  /  MongoDB  /  Redis",
+      "language": "JavaScript"
+    },
+    {
+      "repo": "AuthenticationBackendOnly",
+      "title": "Authentication Backend",
+      "category": "BACKEND",
+      "lines": [
+        "A dedicated authentication backend.",
+        "Exploring secure API development."
+      ],
+      "tech": "JavaScript  /  Backend",
+      "language": "JavaScript"
+    },
+    {
+      "repo": "faceMoodDetectApp",
+      "title": "Face Mood Detection",
+      "category": "AI APPLICATION",
+      "lines": [
+        "Camera-based mood detection",
+        "with a canvas-based mood display."
+      ],
+      "tech": "AI  /  Computer vision",
+      "language": null
+    },
+    {
+      "repo": "Chromaic-Folds",
+      "title": "Chromatic Folds",
+      "category": "FRONTEND EXPERIMENT",
+      "lines": [
+        "An experiment in color, motion",
+        "and CSS geometry."
+      ],
+      "tech": "HTML  /  CSS  /  JavaScript",
+      "language": "CSS"
+    },
+    {
+      "repo": "github-activity-graph",
+      "title": "GitHub Activity Graph",
+      "category": "DEVELOPER TOOL",
+      "lines": [
+        "A dedicated GitHub activity",
+        "graph project."
+      ],
+      "tech": "JavaScript  /  GitHub",
+      "language": "JavaScript"
+    },
+    {
+      "repo": "AIToolCalling",
+      "title": "AI Tool Calling",
+      "category": "AI EXPERIMENT",
+      "lines": [
+        "Exploring AI tool calling",
+        "and application integrations."
+      ],
+      "tech": "JavaScript  /  AI",
+      "language": "JavaScript"
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/manojkumarmeenasir/",
+  "quote": "Build. Debug. Learn. Improve. Repeat."
+}
