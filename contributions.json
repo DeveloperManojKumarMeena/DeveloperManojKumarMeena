@@ -1,14 +1,9 @@
 {
   "source": "GitHub public contribution calendar",
-  "fetchedAt": "2026-12-25T07:44:14.872Z",
-  "start": "2025-12-26",
-  "end": "2026-12-25",
+  "fetchedAt": "2026-12-26T07:21:43.897Z",
+  "start": "2025-12-27",
+  "end": "2026-12-26",
   "days": [
-    {
-      "date": "2025-12-26",
-      "count": 1,
-      "level": 1
-    },
     {
       "date": "2025-12-27",
       "count": 3,
@@ -1826,8 +1821,13 @@
     },
     {
       "date": "2026-12-25",
-      "count": 1,
-      "level": 1
+      "count": 3,
+      "level": 2
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0,
+      "level": 0
     }
   ]
 }
