@@ -1,0 +1,10 @@
+<svg width="850" height="75" viewBox="0 0 850 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 700 20px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #e6edf3; letter-spacing: 0.5px; }
+    .subtitle { font: 400 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #8b949e; }
+    .line { stroke: #21262d; stroke-width: 1; }
+  </style>
+  <text x="10" y="32" class="title">Education &amp; Certifications</text>
+  <text x="10" y="54" class="subtitle">Academic Degrees, Coding Cohorts &amp; Specialized Courses (Click cards to view certificates)</text>
+  <line x1="10" y1="68" x2="840" y2="68" class="line" />
+</svg>

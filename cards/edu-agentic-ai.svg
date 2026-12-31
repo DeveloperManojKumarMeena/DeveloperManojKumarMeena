@@ -1,0 +1,24 @@
+<svg width="280" height="145" viewBox="0 0 280 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.2; }
+    .cat { font: 600 10.5px 'Segoe UI', sans-serif; fill: #e3b341; letter-spacing: 1.2px; }
+    .title { font: 600 14.5px 'Segoe UI', sans-serif; fill: #e6edf3; }
+    .inst { font: 400 12px 'Segoe UI', sans-serif; fill: #8b949e; }
+    .badge { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .badge-txt { font: 500 11px 'Segoe UI', sans-serif; fill: #c9d1d9; }
+    .dot { fill: #e3b341; transform-box: fill-box; transform-origin: center; animation: pulse 2.4s infinite ease-in-out 0.6s; }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.8); } }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .card { opacity: 0; animation: slideIn 0.45s ease-out 0.2s forwards; }
+  </style>
+  <g class="card">
+    <rect x="1" y="1" width="278" height="143" rx="12" class="bg" />
+    <circle cx="22" cy="24" r="3" class="dot" />
+    <text x="33" y="28" class="cat">AI AGENTS</text>
+    <text x="19" y="57" class="title">Agentic AI Starter</text>
+    <text x="19" y="76" class="inst">Online Course</text>
+    <text x="19" y="92" class="inst">Generative AI &amp; Workflows</text>
+    <rect x="19" y="106" width="128" height="24" rx="5" class="badge" />
+    <text x="83" y="122" text-anchor="middle" class="badge-txt">View Certificate ↗</text>
+  </g>
+</svg>

@@ -18,7 +18,22 @@
 ## Education
 
 <div align="center">
-  <img src="./cards/education.svg" width="100%" alt="Technical stack" />
+  <img src="./cards/title-education.svg" width="100%" alt="Education & Certifications" /><br>
+  
+  <a href="https://ik.imagekit.io/qvwd13gwe/Cohort%20Complistion.pdf">
+    <img src="./cards/edu-mern-ai.svg" width="32.5%" alt="MERN with AI" />
+  </a>
+  <a href="https://ik.imagekit.io/qvwd13gwe/PGDCA.pdf">
+    <img src="./cards/edu-pgdca.svg" width="32.5%" alt="PGDCA" />
+  </a>
+  <a href="https://ik.imagekit.io/qvwd13gwe/AgenticAIStarterCour.png.jpg">
+    <img src="./cards/edu-agentic-ai.svg" width="32.5%" alt="Agentic AI Starter Course" />
+  </a><br>
+  
+  <a href="https://ik.imagekit.io/qvwd13gwe/SC-P5ZRVJJNC2.png">
+    <img src="./cards/edu-powerbi.svg" width="32.5%" alt="Power BI Micro Course" />
+  </a>
+  <img src="./cards/edu-frontend.svg" width="32.5%" alt="Frontend Web Development" />
 </div>
 
 
