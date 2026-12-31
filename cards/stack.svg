@@ -1,21 +1,196 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="344" viewBox="0 0 920 344" role="img" aria-label="Technical stack: HTML5, CSS3 / SCSS, JavaScript, React, Node.js, Express, REST APIs, JWT / RBAC, MongoDB, Redis, Git / GitHub, Postman, Jest, Microservices, Razorpay, AI APIs"><title>Technical stack: HTML5, CSS3 / SCSS, JavaScript, React, Node.js, Express, REST APIs, JWT / RBAC, MongoDB, Redis, Git / GitHub, Postman, Jest, Microservices, Razorpay, AI APIs</title><style>
-@keyframes enter {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@keyframes cellIn {from{opacity:0;transform:scale(.4)}72%{opacity:1;transform:scale(1.12)}to{opacity:1;transform:scale(1)}}
-@keyframes barIn {from{transform:scaleY(0)}to{transform:scaleY(1)}}
-@keyframes blink {0%,100%{opacity:1}50%{opacity:.35}}
-@keyframes boot {0%,72%{opacity:1}100%{opacity:0;visibility:hidden}}
-@keyframes fillBoot {from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes sweep {from{transform:translateX(-150px)}to{transform:translateX(950px)}}
-.enter{animation:enter .65s cubic-bezier(.2,.75,.25,1) backwards}
-.cell{transform-box:fill-box;transform-origin:center;animation:cellIn .46s ease-out backwards}
-.bar{transform-box:fill-box;transform-origin:bottom;animation:barIn .8s cubic-bezier(.2,.75,.25,1) backwards}
-.live{animation:blink 1.8s ease-in-out infinite}
-.loader{opacity:0;animation:boot 1.65s ease forwards}
-.progress{transform-box:fill-box;transform-origin:left;animation:fillBoot 1.15s cubic-bezier(.2,.8,.3,1) both}
-.scan{animation:sweep 2s linear 1.4s backwards;opacity:.6}
-.card-surface{transform-box:view-box;transform-origin:center;transition:transform .24s ease}
-@media (hover:hover) and (prefers-reduced-motion:no-preference){
-  svg:hover .card-surface{transform:scale(1.02)}
-}
-@media(prefers-reduced-motion:reduce){.enter,.cell,.bar,.live,.progress,.scan{animation:none!important;opacity:1;transform:none}.loader,.scan{display:none}}
-</style><g class="card-surface"><g transform="translate(13.799999999999999 5.16) scale(.97)"><rect x="0.5" y="0.5" width="919" height="343" rx="13" fill="#0D1117" stroke="#3D392B"/><g class="enter" style="animation-delay:0.35s"><text x="32" y="52" font-family="Georgia, 'Times New Roman', serif" font-style="normal" font-size="36" fill="#F0F6FC" text-anchor="start">What I work with</text><text x="34" y="75" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#A6B0BC" text-anchor="start">Technologies, tools and engineering practices</text></g><g class="enter" style="animation-delay:0.48s"><text x="34" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#F5D979" text-anchor="start">FRONTEND</text><path d="M34 151L886 151" stroke="#3D392B" fill="none"/><rect x="200" y="107" width="78" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="211" y="119" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="223" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">HTML5</text><rect x="288" y="107" width="115.8" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="299" y="119" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="311" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">CSS3 / SCSS</text><rect x="413.8" y="107" width="108" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="424.8" y="119" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="436.8" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">JavaScript</text><rect x="531.8" y="107" width="78" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="542.8" y="119" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="554.8" y="128" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">React</text></g><g class="enter" style="animation-delay:0.62s"><text x="34" y="182" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#F5D979" text-anchor="start">BACKEND</text><path d="M34 206L886 206" stroke="#3D392B" fill="none"/><rect x="200" y="162" width="84.6" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="211" y="174" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="223" y="183" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Node.js</text><rect x="294.6" y="162" width="84.6" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="305.6" y="174" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="317.6" y="183" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Express</text><rect x="389.20000000000005" y="162" width="100.2" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="400.20000000000005" y="174" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="412.20000000000005" y="183" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">REST APIs</text><rect x="499.40000000000003" y="162" width="108" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="510.40000000000003" y="174" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="522.4000000000001" y="183" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">JWT / RBAC</text></g><g class="enter" style="animation-delay:0.76s"><text x="34" y="237" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#F5D979" text-anchor="start">DATA &amp; TOOLS</text><path d="M34 261L886 261" stroke="#3D392B" fill="none"/><rect x="200" y="217" width="84.6" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="211" y="229" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="223" y="238" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">MongoDB</text><rect x="294.6" y="217" width="78" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="305.6" y="229" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="317.6" y="238" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Redis</text><rect x="382.6" y="217" width="123.6" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="393.6" y="229" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="405.6" y="238" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Git / GitHub</text><rect x="516.2" y="217" width="84.6" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="527.2" y="229" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="539.2" y="238" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Postman</text></g><g class="enter" style="animation-delay:0.90s"><text x="34" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600" fill="#F5D979" text-anchor="start">ENGINEERING</text><path d="M34 316L886 316" stroke="#3D392B" fill="none"/><rect x="200" y="272" width="78" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="211" y="284" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="223" y="293" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Jest</text><rect x="288" y="272" width="131.39999999999998" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="299" y="284" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="311" y="293" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Microservices</text><rect x="429.4" y="272" width="92.4" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="440.4" y="284" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="452.4" y="293" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">Razorpay</text><rect x="531.8" y="272" width="84.6" height="32" rx="6" fill="#161B22" stroke="#3D392B"/><rect x="542.8" y="284" width="6" height="6" rx="2" fill="#D4AF37" stroke="none"/><text x="554.8" y="293" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#F0F6FC" text-anchor="start">AI APIs</text></g></g></g></svg>
+<svg width="850" height="390" viewBox="0 0 850 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    /* Theme &amp; Typography */
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1; }
+    .title { font: 700 20px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #e6edf3; letter-spacing: 0.5px; }
+    .subtitle { font: 400 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #8b949e; }
+    .category { font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #e3b341; letter-spacing: 1.5px; }
+    .badge-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.2; transition: all 0.3s ease; }
+    .badge-text { font: 500 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #c9d1d9; }
+    .divider { stroke: #21262d; stroke-width: 1; }
+    .dot { fill: #e3b341; }
+
+    /* Subtle Pulse Animation for Dots */
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .dot-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 2.5s infinite ease-in-out;
+    }
+
+    /* Smooth Fade-In Slide Animation for Rows */
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .row-1 { animation: slideIn 0.5s ease-out forwards; }
+    .row-2 { opacity: 0; animation: slideIn 0.5s ease-out 0.1s forwards; }
+    .row-3 { opacity: 0; animation: slideIn 0.5s ease-out 0.2s forwards; }
+    .row-4 { opacity: 0; animation: slideIn 0.5s ease-out 0.3s forwards; }
+    .row-5 { opacity: 0; animation: slideIn 0.5s ease-out 0.4s forwards; }
+  </style>
+
+  
+  <rect x="0.5" y="0.5" width="849" height="389" rx="16" class="bg" />
+
+  
+  <text x="40" y="48" class="title">Tech Stack &amp; Ecosystem</text>
+  <text x="40" y="70" class="subtitle">Full-Stack Development, Microservices &amp; AI Automation</text>
+
+  
+  <g class="row-1">
+    <text x="40" y="122" class="category">FRONTEND</text>
+    
+    
+    <g transform="translate(185, 102)">
+      <rect width="84" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.1s;" />
+      <text x="27" y="21" class="badge-text">React</text>
+    </g>
+    
+    <g transform="translate(279, 102)">
+      <rect width="110" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.3s;" />
+      <text x="27" y="21" class="badge-text">JavaScript</text>
+    </g>
+    
+    <g transform="translate(399, 102)">
+      <rect width="122" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.5s;" />
+      <text x="27" y="21" class="badge-text">Tailwind CSS</text>
+    </g>
+    
+    <g transform="translate(531, 102)">
+      <rect width="86" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.7s;" />
+      <text x="27" y="21" class="badge-text">Redux</text>
+    </g>
+  </g>
+  <line x1="40" y1="149" x2="810" y2="149" class="divider" />
+
+  
+  <g class="row-2">
+    <text x="40" y="179" class="category">BACKEND</text>
+    
+    
+    <g transform="translate(185, 159)">
+      <rect width="94" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.2s;" />
+      <text x="27" y="21" class="badge-text">Node.js</text>
+    </g>
+    
+    <g transform="translate(289, 159)">
+      <rect width="94" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.4s;" />
+      <text x="27" y="21" class="badge-text">Express</text>
+    </g>
+    
+    <g transform="translate(393, 159)">
+      <rect width="108" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.6s;" />
+      <text x="27" y="21" class="badge-text">REST APIs</text>
+    </g>
+    
+    <g transform="translate(511, 159)">
+      <rect width="108" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.8s;" />
+      <text x="27" y="21" class="badge-text">RabbitMQ</text>
+    </g>
+  </g>
+  <line x1="40" y1="206" x2="810" y2="206" class="divider" />
+
+  
+  <g class="row-3">
+    <text x="40" y="236" class="category">DATABASE</text>
+    
+    
+    <g transform="translate(185, 216)">
+      <rect width="106" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.15s;" />
+      <text x="27" y="21" class="badge-text">MongoDB</text>
+    </g>
+    
+    <g transform="translate(301, 216)">
+      <rect width="80" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.35s;" />
+      <text x="27" y="21" class="badge-text">Redis</text>
+    </g>
+    
+    <g transform="translate(391, 216)">
+      <rect width="102" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.55s;" />
+      <text x="27" y="21" class="badge-text">Pinecone</text>
+    </g>
+    
+    <g transform="translate(503, 216)">
+      <rect width="108" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.75s;" />
+      <text x="27" y="21" class="badge-text">Mongoose</text>
+    </g>
+  </g>
+  <line x1="40" y1="263" x2="810" y2="263" class="divider" />
+
+  
+  <g class="row-4">
+    <text x="40" y="293" class="category">AI &amp; AGENTS</text>
+    
+    
+    <g transform="translate(185, 273)">
+      <rect width="110" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.25s;" />
+      <text x="27" y="21" class="badge-text">LangChain</text>
+    </g>
+    
+    <g transform="translate(305, 273)">
+      <rect width="114" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.45s;" />
+      <text x="27" y="21" class="badge-text">LangGraph</text>
+    </g>
+    
+    <g transform="translate(429, 273)">
+      <rect width="74" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.65s;" />
+      <text x="27" y="21" class="badge-text">RAG</text>
+    </g>
+    
+    <g transform="translate(513, 273)">
+      <rect width="70" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.85s;" />
+      <text x="27" y="21" class="badge-text">n8n</text>
+    </g>
+  </g>
+  <line x1="40" y1="320" x2="810" y2="320" class="divider" />
+
+  
+  <g class="row-5">
+    <text x="40" y="350" class="category">DEVOPS &amp; TOOLS</text>
+    
+    
+    <g transform="translate(185, 330)">
+      <rect width="90" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.2s;" />
+      <text x="27" y="21" class="badge-text">Docker</text>
+    </g>
+    
+    <g transform="translate(285, 330)">
+      <rect width="122" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.4s;" />
+      <text x="27" y="21" class="badge-text">Git &amp; GitHub</text>
+    </g>
+    
+    <g transform="translate(417, 330)">
+      <rect width="98" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.6s;" />
+      <text x="27" y="21" class="badge-text">Postman</text>
+    </g>
+    
+    <g transform="translate(525, 330)">
+      <rect width="76" height="32" rx="6" class="badge-bg" />
+      <circle cx="15" cy="16" r="3" class="dot dot-anim" style="animation-delay: 0.8s;" />
+      <text x="27" y="21" class="badge-text">AWS</text>
+    </g>
+  </g>
+</svg>
