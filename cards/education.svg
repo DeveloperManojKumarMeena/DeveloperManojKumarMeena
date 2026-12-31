@@ -1,0 +1,133 @@
+<svg width="850" height="440" viewBox="0 0 850 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    /* Theme &amp; Typography */
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1; }
+    .title { font: 700 20px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #e6edf3; letter-spacing: 0.5px; }
+    .subtitle { font: 400 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #8b949e; }
+    .category { font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #e3b341; letter-spacing: 1.5px; }
+    .course-title { font: 600 14px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #e6edf3; }
+    .inst-text { font: 400 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #8b949e; }
+    .badge-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.2; transition: all 0.3s ease; }
+    .badge-link:hover .badge-bg { fill: #1f2937; stroke: #e3b341; }
+    .badge-text { font: 500 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #c9d1d9; }
+    .badge-na { fill: #161b22; stroke: #21262d; stroke-width: 1.2; }
+    .badge-text-na { font: 500 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; fill: #6e7681; }
+    .divider { stroke: #21262d; stroke-width: 1; }
+    .dot { fill: #e3b341; }
+
+    /* Subtle Pulse Animation for Dots */
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .dot-anim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 2.5s infinite ease-in-out;
+    }
+
+    /* Smooth Fade-In Slide Animation for Rows */
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .row-1 { animation: slideIn 0.5s ease-out forwards; }
+    .row-2 { opacity: 0; animation: slideIn 0.5s ease-out 0.1s forwards; }
+    .row-3 { opacity: 0; animation: slideIn 0.5s ease-out 0.2s forwards; }
+    .row-4 { opacity: 0; animation: slideIn 0.5s ease-out 0.3s forwards; }
+    .row-5 { opacity: 0; animation: slideIn 0.5s ease-out 0.4s forwards; }
+  </style>
+
+  
+  <rect x="0.5" y="0.5" width="849" height="439" rx="16" class="bg" />
+
+  
+  <text x="40" y="48" class="title">Education &amp; Certifications</text>
+  <text x="40" y="70" class="subtitle">Academic Degrees, Coding Cohorts &amp; Specialized Online Courses</text>
+
+  
+  <g class="row-1">
+    <text x="40" y="120" class="category">FRONTEND</text>
+    <circle cx="195" cy="115" r="3.5" class="dot dot-anim" style="animation-delay: 0.1s;" />
+    <text x="210" y="114" class="course-title">Frontend Web Development</text>
+    <text x="210" y="132" class="inst-text">Miths Coder Academy, Jaipur</text>
+    
+    
+    <g transform="translate(658, 102)">
+      <rect width="152" height="32" rx="6" class="badge-na" />
+      <text x="76" y="20" text-anchor="middle" class="badge-text-na">Certificate N/A</text>
+    </g>
+  </g>
+  <line x1="40" y1="152" x2="810" y2="152" class="divider" />
+
+  
+  <g class="row-2">
+    <text x="40" y="185" class="category">FULL-STACK &amp; AI</text>
+    <circle cx="195" cy="180" r="3.5" class="dot dot-anim" style="animation-delay: 0.25s;" />
+    <text x="210" y="179" class="course-title">MERN with AI</text>
+    <text x="210" y="197" class="inst-text">Sheryians Coding School, Bhopal</text>
+    
+    
+    <a href="https://ik.imagekit.io/qvwd13gwe/Cohort%20Complistion.pdf" target="_blank" class="badge-link">
+      <g transform="translate(658, 167)">
+        <rect width="152" height="32" rx="6" class="badge-bg" />
+        <circle cx="16" cy="16" r="2.5" class="dot dot-anim" style="animation-delay: 0.35s;" />
+        <text x="30" y="20" class="badge-text">View Certificate ↗</text>
+      </g>
+    </a>
+  </g>
+  <line x1="40" y1="217" x2="810" y2="217" class="divider" />
+
+  
+  <g class="row-3">
+    <text x="40" y="250" class="category">DIPLOMA</text>
+    <circle cx="195" cy="245" r="3.5" class="dot dot-anim" style="animation-delay: 0.4s;" />
+    <text x="210" y="244" class="course-title">PGDCA</text>
+    <text x="210" y="262" class="inst-text">University of Technology, Jaipur</text>
+    
+    
+    <a href="https://ik.imagekit.io/qvwd13gwe/PGDCA.pdf" target="_blank" class="badge-link">
+      <g transform="translate(658, 232)">
+        <rect width="152" height="32" rx="6" class="badge-bg" />
+        <circle cx="16" cy="16" r="2.5" class="dot dot-anim" style="animation-delay: 0.5s;" />
+        <text x="30" y="20" class="badge-text">View Certificate ↗</text>
+      </g>
+    </a>
+  </g>
+  <line x1="40" y1="282" x2="810" y2="282" class="divider" />
+
+  
+  <g class="row-4">
+    <text x="40" y="315" class="category">AI AGENTS</text>
+    <circle cx="195" cy="310" r="3.5" class="dot dot-anim" style="animation-delay: 0.55s;" />
+    <text x="210" y="309" class="course-title">Agentic AI Starter Course</text>
+    <text x="210" y="327" class="inst-text">Online</text>
+    
+    
+    <a href="https://ik.imagekit.io/qvwd13gwe/AgenticAIStarterCour.png.jpg" target="_blank" class="badge-link">
+      <g transform="translate(658, 297)">
+        <rect width="152" height="32" rx="6" class="badge-bg" />
+        <circle cx="16" cy="16" r="2.5" class="dot dot-anim" style="animation-delay: 0.65s;" />
+        <text x="30" y="20" class="badge-text">View Certificate ↗</text>
+      </g>
+    </a>
+  </g>
+  <line x1="40" y1="347" x2="810" y2="347" class="divider" />
+
+  
+  <g class="row-5">
+    <text x="40" y="380" class="category">ANALYTICS</text>
+    <circle cx="195" cy="375" r="3.5" class="dot dot-anim" style="animation-delay: 0.7s;" />
+    <text x="210" y="374" class="course-title">Power BI Micro Course</text>
+    <text x="210" y="392" class="inst-text">Online</text>
+    
+    
+    <a href="https://ik.imagekit.io/qvwd13gwe/SC-P5ZRVJJNC2.png" target="_blank" class="badge-link">
+      <g transform="translate(658, 362)">
+        <rect width="152" height="32" rx="6" class="badge-bg" />
+        <circle cx="16" cy="16" r="2.5" class="dot dot-anim" style="animation-delay: 0.8s;" />
+        <text x="30" y="20" class="badge-text">View Certificate ↗</text>
+      </g>
+    </a>
+  </g>
+</svg>

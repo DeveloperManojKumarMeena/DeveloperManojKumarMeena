@@ -14,7 +14,13 @@
   <img src="./cards/stack.svg" width="100%" alt="Technical stack" />
 </div>
 
----
+
+## Education
+
+<div align="center">
+  <img src="./cards/education.svg" width="100%" alt="Technical stack" />
+</div>
+
 
 ## GitHub activity
 
